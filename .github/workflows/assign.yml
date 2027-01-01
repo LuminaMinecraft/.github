@@ -1,0 +1,22 @@
+name: Assign new issues
+on:
+  issues:
+    types: [opened]
+
+permissions:
+  issues: write
+
+jobs:
+  assign:
+    if: github.event.issue.assignees[0] == null
+    runs-on: ubuntu-latest
+    steps:
+      - name: Assign unclaimed reports to SaigeDevv
+        env:
+          GH_TOKEN: ${{ github.token }}
+          ISSUE_NUMBER: ${{ github.event.issue.number }}
+        run: |
+          endpoint="repos/$GITHUB_REPOSITORY/issues/$ISSUE_NUMBER"
+          if [ "$(gh api "$endpoint" --jq '.assignees | length')" = 0 ]; then
+            gh api --silent --method POST "$endpoint/assignees" -f 'assignees[]=SaigeDevv'
+          fi
