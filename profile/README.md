@@ -6,27 +6,31 @@
 </p>
 
 <p align="center">
-  <strong>We’re building a space-themed Minecraft server.</strong><br>
-  This is where we share the tools we build along the way.
+  <strong>Lumina is a space-themed Minecraft server for Java Edition, currently in development.</strong>
 </p>
 
-## [slipway](https://github.com/LuminaMinecraft/slipway)
+## Building Lumina
 
-A Minecraft plugin can fail to load while the server keeps running. A check that only asks “is the server up?” would call that a successful update.
+We’re building the network players connect to, the games they’ll play, and the little details that make the server feel like Lumina.
 
-With **slipway**, you can ask for the line in the log that says your plugin actually started. It signs each release, verifies the files on the server and rolls back if the new version fails its checks.
+Our game servers use [Minestom](https://minestom.net/). Each match can run in its own world, so we can try out new rules for one game without changing how the others play. We build shared features once and bring them into each game that needs them.
+
+## A year on Lumina
+
+Even the server icon gets in on the events. On April Fools’ Day, a rubber duck takes the rocket’s job. In summer, a submarine sails by. And when the server’s down for maintenance, you can see who’s fixing it.
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/LuminaMinecraft/.github/main/assets/flow-dark.png">
-    <img width="896" src="https://raw.githubusercontent.com/LuminaMinecraft/.github/main/assets/flow-light.png" alt="A crate, a sealed manifest, a potion and a server illustrate the release process. Pack, sign, test, roll out.">
-  </picture>
+  <img width="18%" src="https://raw.githubusercontent.com/LuminaMinecraft/.github/main/assets/april-fools.png" alt="April Fools — an upside-down L and a rubber duck">
+  <img width="18%" src="https://raw.githubusercontent.com/LuminaMinecraft/.github/main/assets/summer.png" alt="Summer — a submarine beneath a straw hat">
+  <img width="18%" src="https://raw.githubusercontent.com/LuminaMinecraft/.github/main/assets/halloween.png" alt="Halloween — a witch hat and orange L">
+  <img width="18%" src="https://raw.githubusercontent.com/LuminaMinecraft/.github/main/assets/christmas.png" alt="Christmas — snow and a Santa hat">
+  <img width="18%" src="https://raw.githubusercontent.com/LuminaMinecraft/.github/main/assets/maintenance.png" alt="Maintenance — a tiny mechanic repairing the rocket">
 </p>
 
-Plugins update when the host restarts. For services that can run side by side, slipway keeps the old version serving players until the new one is ready.
+## On GitHub
 
-**[Try it locally](https://github.com/LuminaMinecraft/slipway#try-it-on-your-own-machine)** · [Read the code](https://github.com/LuminaMinecraft/slipway) · [Report a bug](https://github.com/LuminaMinecraft/slipway/issues/new/choose)
+Most of Lumina’s game code is private while we build the server. Here you can [explore our public projects](https://github.com/orgs/LuminaMinecraft/repositories) or [see how we animate the rocket](https://github.com/LuminaMinecraft/.github#pixel-art).
 
 ---
 
-[Contributing](https://github.com/LuminaMinecraft/.github/blob/main/CONTRIBUTING.md) · [Report a security issue privately](https://github.com/LuminaMinecraft/.github/security/advisories/new) · [Behind the pixel art](https://github.com/LuminaMinecraft/.github#pixel-art)
+[Contributing](https://github.com/LuminaMinecraft/.github/blob/main/CONTRIBUTING.md) · [Report a security issue privately](https://github.com/LuminaMinecraft/.github/security/advisories/new)
