@@ -21,3 +21,9 @@ Commit the updated [assets](assets/) alongside the source. Check both diagram pa
 ## Community defaults
 
 [Contributing](CONTRIBUTING.md), [security reporting](SECURITY.md), [issue forms](.github/ISSUE_TEMPLATE/) and the [pull request template](.github/PULL_REQUEST_TEMPLATE.md) are shared defaults. Individual repositories can supply their own versions.
+
+## Checking a profile change
+
+Run `python3 .github/check_profile.py` from the repository root. It checks that the profile embeds images from this repository, that each file has the expected PNG or GIF header, and that each image has alternative text. The same check runs on pull requests to `main`.
+
+New issues in this repository go to @SaigeDevv for triage unless someone is already assigned.
